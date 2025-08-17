@@ -121,7 +121,7 @@ public class Gasolinera
      * Retorna la cantidad de surtidores que hay en la gasolinera
      * @return Cantidad de surtidores
      */
-    public int getCantidadSurtidores( )
+    public int getCantidadSurtidores( ) 
     {
         return surtidores.length;
     }
